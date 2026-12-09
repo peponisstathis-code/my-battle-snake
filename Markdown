@@ -1,0 +1,11 @@
+## Description
+## Type of Change
+- [ ] Bug fix
+- [ ] Feature
+- [ ] Refactor / Style
+- [ ] Config / Docs
+
+## Checklist
+- [ ] Ran lint and formatter
+- [ ] Tested with Battlesnake CLI
+- [ ] Updated CHANGELOG.md
